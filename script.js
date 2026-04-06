@@ -323,7 +323,7 @@ function startPhotoShow() {
     const photos = [
         {
             text: 'Photo 1💕',
-            image: './images 1/photo1 (15).jpg'
+            image: './images 1/photo1 (15).JPG'
         },
         {
             text: 'Photo 2 🎂',
@@ -331,7 +331,7 @@ function startPhotoShow() {
         },
         {
             text: 'Photo 3 🌟',
-            image: './images 1/photo1 (14).jpg'
+            image: './images 1/photo1 (14).JPG'
         },
         {
             text: 'Photo 4❤️',
